@@ -23,6 +23,10 @@ First we want to make sure you're not behind a [CGNAT](https://en.wikipedia.org/
 
 For this find out your external IP address [by visiting this site](https://www.whatsmyip.org).
 
+The easiest check is to compare it with the WAN (or Internet) IP shown in your router's web interface. If they match, you're not behind CGNAT. If the router's WAN IP is between `100.64.0.0` and `100.127.255.255`, you are. [This CGNAT check](https://whatismyiper.com/cgnat-check) can compare them for you.
+
+If you can't get into your router, use `tracert` instead.
+
 Then [open CMD](https://www.lifewire.com/how-to-open-command-prompt-2618089#toc-open-command-prompt-in-windows-10) and type in:
 
 ```txt
@@ -31,7 +35,7 @@ tracert <your external IP address here>
 
 if only your external IP address shows up when the commands exits you're good.
 
-If you get 2 entries or more you're likely behind a [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade\_NAT). Your only options in this case are either to ask your ISP to give you a public IP address or check whether at least your IPv6 address is public.
+If you get 2 entries or more you're likely behind a [CGNAT](https://en.wikipedia.org/wiki/Carrier-grade\_NAT), or behind a second router in your home (for example an ISP modem plus your own router). A second router you can fix: put the modem in bridge mode or forward the port on both. For CGNAT, your only options in this case are either to ask your ISP to give you a public IP address or check whether at least your IPv6 address is public.
 
 ## Port forwarding
 
