@@ -18,14 +18,14 @@ On Steam Deck, complete the following in desktop mode. You may return to game mo
     6. If Titanfall 2 still fails to launch, delete the prefix again and try installing with the other version of Proton.
  2. Install the latest version of Northstar using [FlightCore](../installing-northstar/northstar-installers/README.md#geckoeidechse-flightcore), [Viper](../installing-northstar/northstar-installers/README.md#0negal-viper), or do it manually
     1. For manual install download the latest version of Northstar from the [releases](https://github.com/R2Northstar/Northstar/releases) page
-    2. Then extract all contents of the file to your Titanfall 2 folder ( Right click _Titanfall 2_ > Open _Properties_ > Click _Local Files_ > Click _Browse_ )
+    2. Then extract all contents of the file to your Titanfall 2 folder ( Right click _Titanfall 2_ > Open _Properties_ > Click _Installed Files_ > Click _Browse_ )
  3. Install a current version of Proton GE.<br>
     1. **Protonup-QT**: Select GE-Proton in the _Add version_ menu and press _Install_.
     2. **ProtonPlus**: GE-Proton can also be installed via ProtonPlus.
     3. **Manual**: Download the latest release of [GE-Proton](https://github.com/GloriousEggroll/proton-ge-custom/releases/), extract it, and place the `Proton X.Y-Z/` folder in one of the following directories (you may need to create `compatibilitytools.d/`):
          * **Steam (Native Package) & Steam Deck:** `~/.local/share/Steam/compatibilitytools.d/`
          * **Steam (Flatpak):** `~/.var/app/com.valvesoftware.Steam/data/Steam/compatibilitytools.d/`
- 4. Restart Steam. Head to `Properties -> Compatibility` under Titanfall2. Check `Force the use of a specific Steam Play compatibility tool` checkbox, then set the Steam Play compatibility tool to GE-Proton.
+ 4. Restart Steam. Head to `Properties -> Compatibility` under Titanfall2. Open the `Select compatibility tool` list and choose GE-Proton ([the old checkbox is gone](https://steamvaults.org/blog/steam-linux-native-vs-proton-build#which-to-pick) since October 2026).
  5. Add `%command% -northstar` as a [launch option](../installing-northstar/troubleshooting.md#launch-opts) to Titanfall2
  6. Launch Titanfall2, it should now launch Northstar
 
